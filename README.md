@@ -28,6 +28,7 @@ Central documentation repository for the **Afaq** platform. This repository is t
 
 ### Architecture
 - [System Overview, Data Ownership & Security Boundaries](./architecture/system-overview.md)
+- [Pact Contract Catalog & Governance](./architecture/pact-contracts.md)
 
 ### Cross-Service Architecture Decision Records (ADRs)
 - [ADR 0001: Central Database Repository as Sole Schema Authority](./adr/0001-central-database-repository.md)
